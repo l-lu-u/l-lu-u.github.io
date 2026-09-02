@@ -238,9 +238,6 @@ img {
 .blog-feed--item {
     padding: 1.6rem 0;
 }
-.blog-feed--item:last-child {
-    border-bottom: none;
-}
 .blog-feed--item a {
     display: block;
     padding: 1.2rem;

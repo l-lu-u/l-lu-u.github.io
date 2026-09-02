@@ -229,6 +229,51 @@ img {
     margin-top: 1rem;
 }
 
+/* Blog Feed */
+.blog-feed {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+.blog-feed--item {
+    padding: 1.6rem 0;
+}
+.blog-feed--item:last-child {
+    border-bottom: none;
+}
+.blog-feed--item a {
+    display: block;
+    padding: 1.2rem;
+    background: none;
+    border: 1px dotted black;
+    text-decoration: none;
+}
+.blog-feed--item a:hover {
+    color: var(--colour-highlight);
+    background: bloack;
+}
+.blog-feed--title {
+    font-size: 2rem;
+    font-weight: 600;
+    margin: 0 0 .4rem;
+}
+.blog-feed--date {
+    font-size: 1.3rem;
+    margin: 0 0 .6rem;
+    opacity: .7;
+}
+.blog-feed--desc {
+    font-size: 1.5rem;
+    margin: 0;
+}
+.blog-feed-more {
+    margin-top: 2rem;
+}
+.blog-feed-more a {
+    text-decoration: underline;
+    background: var(--colour-highlight);
+}
+
 /* Post */
 
 /* Video */ 

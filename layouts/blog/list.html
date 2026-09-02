@@ -1,0 +1,22 @@
+{{ define "page" }}
+<article class="container">
+  <div class="container-post">
+    <h1>Blog</h1>
+    {{ $posts := site.Data.blog.posts }}
+    {{ if $posts }}
+    <ul class="blog-feed">
+      {{ range $posts }}
+      <li class="blog-feed--item">
+        <a href="{{ .link }}" target="_blank" rel="noopener">
+          <p class="blog-feed--title">{{ .title }}</p>
+          <p class="blog-feed--date">{{ .date }}</p>
+          {{ with .description }}<p class="blog-feed--desc">{{ . }}</p>{{ end }}
+        </a>
+      </li>
+      {{ end }}
+    </ul>
+    {{ end }}
+    <p class="blog-feed-more"><a href="https://luulen.substack.com/" target="_blank" rel="noopener">Follow/subscribe on Substack →</a></p>
+  </div>
+</article>
+{{ end }}

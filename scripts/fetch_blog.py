@@ -44,11 +44,25 @@ def main():
             with urllib.request.urlopen(req, timeout=30, context=ctx) as resp:
                 xml_bytes = resp.read()
     except Exception as exc:  # keep the site buildable even if the feed is down
-        # Write an empty/error state so Hugo still builds.
+        print("feed fetch failed:", exc)
+        # Only overwrite data/blog.json if it already has posts (committed source
+        # of truth). Otherwise the list would silently disappear on a transient
+        # failure (e.g. Substack blocking GitHub Actions); an empty array makes
+        # the template's `{{ if $posts }}` omit the entire list.
+        try:
+            with open(OUT, encoding="utf-8") as fh:
+                existing = json.load(fh)
+            if existing.get("posts"):
+                print("kept existing blog.json with", len(existing["posts"]), "posts")
+                return
+        except FileNotFoundError:
+            pass
+        except json.JSONDecodeError:
+            pass
         os.makedirs(os.path.dirname(OUT), exist_ok=True)
         with open(OUT, "w", encoding="utf-8") as fh:
             json.dump({"posts": []}, fh)
-        print("feed fetch failed:", exc)
+        print("wrote empty blog.json (no existing posts to fall back to)")
         return
 
     root = ET.fromstring(xml_bytes)
@@ -58,6 +72,19 @@ def main():
         title = cdata_text(item.find("title"))
         pub_raw = cdata_text(item.find("pubDate"))
         desc_html = cdata_text(item.find("description"))
+
+        # Preview image from the <enclosure> element (Substack puts the post's
+        # cover/thumbnail here). Fall back to the channel-level image if absent.
+        image = ""
+        enclosure = item.find("enclosure")
+        if enclosure is not None:
+            enc_url = enclosure.get("url", "")
+            if enclosure.get("type", "").startswith("image"):
+                image = enc_url
+        if not image:
+            chan_image = root.find("channel/image/url")
+            if chan_image is not None:
+                image = cdata_text(chan_image)
 
         date_label = ""
         try:
@@ -72,6 +99,7 @@ def main():
             "link": link,
             "date": date_label,
             "description": strip_html(desc_html),
+            "image": image,
         })
 
     os.makedirs(os.path.dirname(OUT), exist_ok=True)

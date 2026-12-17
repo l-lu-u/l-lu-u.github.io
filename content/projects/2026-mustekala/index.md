@@ -4,7 +4,7 @@ subtitle: "drawings, the role of design in society"
 description: "ways of making sense and making kin"
 image: "./images/"
 date: 2026-11-25T07:07:07+01:00
-draft: true
+draft: false
 ---
 
 *Drawings on the role of design in society*
@@ -28,3 +28,7 @@ Kaisu encouraged me to show my personal take as a design researcher. This advice
 I remember once in a class, when asked to make a portrait of "a designer," my group mates and I gradually sketched an octopus-like creature. I now do often finds myself working like an octopus, shifting between "a designer", "an artist", or "a researcher" when introducing myself. As I wrote in my bio for Mustekala, I feel as if I am "meandering across the space with arms reaching in many directions at once."
 
 And here it is, like the name of this magazine, mustekala (octopus, or literally "ink-fish"), design shows up as: something multi-limbed or even Cthulhuesque; something expansive and hard to confine; something eagerly absorbs nutrients from its surrounding and gets "distilled" at the same time; something lively, fun, and hot - until it burns!
+
+{{< video src="/videos/2026-mustekala.mov" type="video/mp4" controls="yes" preload="auto" >}}
+
+*Paperivene pilviin / Paper boat to the cloud, Lù (2026)*

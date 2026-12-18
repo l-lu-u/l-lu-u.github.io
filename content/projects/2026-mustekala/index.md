@@ -9,15 +9,19 @@ draft: false
 
 *Drawings on the role of design in society*
 
-In November 2026, I completed a series of the drawings for the Design issue of cultural magazine Mustekala. Many thanks to design historians Kaisu Savola (my MA thesis advisor <3) and Frans Autio, who together edited this special issue. And please, have a read of the articles here: [https://mustekala.info/teemanumerot/muotoilun-ja-sen-tutkimuksen-laajenevat-aariviivat/](https://mustekala.info/teemanumerot/muotoilun-ja-sen-tutkimuksen-laajenevat-aariviivat/).
+In November 2026, I completed a series of drawings for the Design issue of cultural magazine Mustekala. Many thanks to design historians Kaisu Savola (my MA thesis advisor <3) and Frans Autio, who together edited this special issue. And please, have a read of the articles here: [https://mustekala.info/teemanumerot/muotoilun-ja-sen-tutkimuksen-laajenevat-aariviivat/](https://mustekala.info/teemanumerot/muotoilun-ja-sen-tutkimuksen-laajenevat-aariviivat/).
 
 [![Ways of Making Sense and Making Kin](./images/final-mustekala-introduction.jpg)](./images/final-mustekala-introduction.jpg)
 
 *Ways of Making Sense and Making Kin, Lù (2026)*
 
-These illustrations were inspired by a specific kind of octopus, the argonaut (paper nautilus), or paperivene in Finnish ("paper boat"). The female argonaut is known for its ability to build and repair its delicate egg case. On the drawing, the argonaut's arms are coloured to visualise the professional identities of recipients of the Finnish State Prize for Design (Muotoilun valtionpalkinto) from 1969 to 2025. This is less of a focus on this series of illustrations, though gathering and analysing this dataset had helped immerse myself in the topic.
+These illustrations were inspired by a specific kind of octopus, the argonaut (paper nautilus), or paperivene in Finnish ("paper boat"). The female argonaut is known for its ability to build and repair its delicate egg case. In the drawing, the argonaut's arms are coloured to visualise the professional identities of recipients of the Finnish State Prize for Design (Muotoilun valtionpalkinto) from 1969 to 2025. This is less of a focus in this series of illustrations, though gathering and analysing this dataset has helped me immerse myself in the topic.
 
-I was tasked to illustrate "the role of design in society" with consideration to the themes of each article: technology, gender, climate crisis, decolonisation, and (the invisibility of) design discourse. It felt exciting yet scary: I rarely work as an illustrator and I learnt how to draw (confidently) fairly late, probably over the spring of 2022. 
+[![A print imagining how Paper Nautilus sailing on the sea, made in the 19th century](./images/reference-paper-nautilus.jpg)](./images/reference-paper-nautilus.jpg)
+
+*A print imagining how Paper Nautilus sailing on the sea, Anonymous engraver (1842)*
+
+I was tasked to illustrate "the role of design in society" with consideration of the theme of each article: technology, gender, climate crisis, decolonisation, and (the invisibility of) design discourse. It felt exciting yet scary (and that makes it even more exciting): I rarely work as an illustrator and I learnt how to draw (confidently) fairly late, probably over the spring of 2022. 
 
 I draw, but drawings are not often the centre of my work. Drawings are sometimes created as "byproducts" of the process: to imagine possible concepts, to plan out the follow-up actions (e.g., circuits or printmaking), or to communicate abstract or complicated ideas (e.g., diagrams or some physical setup instructions). Other than a tool, drawing is also used as a technique to approach things that seem distant from "art" or "creativity" - like the root-tracing workshops I did with my colleagues Vertti and Begüm at [Onto](https://www.onto.fi/). 
 
@@ -36,3 +40,5 @@ Below is an animated version of "Paperivene pilviin" (English: Paper boat to the
 {{< video src="/videos/2026-mustekala.mov" type="video/mp4" controls="yes" preload="auto" >}}
 
 *"Paperivene pilviin", illustrated and animated by Lù (2026).*
+
+### Finnish State Prize for Design (Muotoilun valtionpalkinto)
